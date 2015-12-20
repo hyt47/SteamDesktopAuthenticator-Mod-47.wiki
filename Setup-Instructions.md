@@ -62,3 +62,8 @@
 **This contains your sensitive Steam account details.**
 
 **You should back this up, and NEVER share it with someone else.**
+
+**★ WARNING:**
+  - **Do not delete or lose the maFiles directory! This will remove all your Steam account info!**
+  - **Doing this will completely lock you out of your Steam account!**
+  - If you don't want this program anymore, read the section below **"Remove authenticator:"**
