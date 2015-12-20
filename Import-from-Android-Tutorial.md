@@ -17,7 +17,7 @@
 
 **9)** If prompted, tap "Allow" on the root access prompt.
 
-**Detected - The Rest it's easy**
+**Device Detected - The Rest it's easy**
 
 --------------------
 
