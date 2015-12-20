@@ -78,6 +78,7 @@
 
 **You should back this up, and NEVER share it with someone else.**
   
+------
   
 **★ WARNING:**
   - **Do not delete or lose the maFiles directory! This will remove all your Steam account info!**
