@@ -1,3 +1,4 @@
+- If you used **Family View** on Steam make sure it's **off**
 - Download the latest Steam Desktop Authenticator
 - Extract "Steam Desktop Authenticator" somewhere very safe on your computer. If you lose the files you can lose access to your Steam account.
 - Run the program `Steam Desktop Authenticator.exe`
@@ -41,12 +42,12 @@
     - add a password **easy to Remember**
     - **write it down on paper & place it somewhere safe**
     
-  - **Trade Confirmations & Steam Authenticator Code** - Select your account from the list to view the current Code, and click `Trade Confirmations` to see pending trade confirmations.
-
+##★ Backup:
 - **Arhive the folder** `maFiles` to have it as a backup and place it somewhere safe
-
-- **Get Backup Steam Guard Codes** 
-(Steam > Settings > Manage Steam Guard Account Security > Get Backup Steam Guard Codes)
+- **Create a backup for revocation code & encription key (if u choose to add one to the app)**
+- **Arhive the program including your Steam data maFiles to have it as a Backup**
+- **Get Backup Steam Guard Codes**
+  (Steam > Settings > Manage Steam Guard Account Security > Get Backup Steam Guard Codes)
 
 --------------------
 
@@ -55,6 +56,7 @@
 **This contains your sensitive Steam account details.**
 
 **You should back this up, and NEVER share it with someone else.**
+
 
 **★ WARNING:**
   - **Do not delete or lose the maFiles directory! This will remove all your Steam account info!**
