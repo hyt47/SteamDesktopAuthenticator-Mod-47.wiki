@@ -5,6 +5,7 @@
 
       (if your windows is running on 64 bits also install - vcredist_x86.exe)
 
+-----
 
 - **Error logging in. Steam returned "General Failure"**
 
