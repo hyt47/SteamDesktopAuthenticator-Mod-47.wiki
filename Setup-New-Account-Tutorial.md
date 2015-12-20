@@ -63,13 +63,6 @@
   - if u lose Backup Steam Guard Codes but u have the rest, get them again from steam
   - other situations, your account is gone. **Don't lose your data!!!**
 
---------------------
-
-**All data is stored in the `maFiles` folder where you extracted the program to.**
-
-**This contains your sensitive Steam account details.**
-
-**You should back this up, and NEVER share it with someone else.**
 
 --------------------
 
