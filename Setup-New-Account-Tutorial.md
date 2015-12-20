@@ -52,7 +52,18 @@
   (Steam > Settings > Manage Steam Guard Account Security > Get Backup Steam Guard Codes)
 
 ##★ WARNING:
-**If you lose your Steam Data your account may be lost !!!**
+  - **If you lose your Steam Data your account may be lost !!!**
+  - **Do not delete or lose the maFiles directory! This will remove all your Steam account info!**
+  - **Doing this will completely lock you out of your Steam account!**
+  - If you don't want this program anymore, read the section **"Remove the Authenticator Tutorial"**
+
+--------------------
+
+**All data is stored in the** `maFiles` **folder where you extracted the program.**
+
+**This contains your sensitive Steam account details.**
+
+**You should back this up, and NEVER share it with someone else.**
 
 --------------------
 
@@ -64,19 +75,7 @@
   - other situations, your account is gone. **Don't lose your data!!!**
 
 
---------------------
 
-**All data is stored in the** `maFiles` **folder where you extracted the program.**
-
-**This contains your sensitive Steam account details.**
-
-**You should back this up, and NEVER share it with someone else.**
   
-------
-  
-**★ WARNING:**
-  - **Do not delete or lose the maFiles directory! This will remove all your Steam account info!**
-  - **Doing this will completely lock you out of your Steam account!**
-  - If you don't want this program anymore, read the section **"Remove the Authenticator Tutorial"**
 
 
