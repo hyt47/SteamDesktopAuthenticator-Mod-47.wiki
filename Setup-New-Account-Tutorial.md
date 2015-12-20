@@ -1,6 +1,6 @@
 - If you used **Family View** on Steam make sure it's **off**
 - Download the latest Steam Desktop Authenticator
-- Extract "Steam Desktop Authenticator" somewhere very safe on your computer. If you lose the files you can lose access to your Steam account.
+- Extract the program somewhere very safe on your computer. If you lose the files you can lose access to your Steam account.
 - Run the program `Steam Desktop Authenticator`
 - **Add phone number to steam:**
 
