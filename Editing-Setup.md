@@ -1,5 +1,3 @@
-
-## Setup Instructions:
 **For Windows Vista, 7, 8, 10**
 - Install [Microsoft .NET Framework 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42643)
 - Install [Visual C++ Redistributable 2013 - vcredist_x86.exe](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
