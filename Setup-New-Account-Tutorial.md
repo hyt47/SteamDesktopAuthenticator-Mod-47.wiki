@@ -56,12 +56,13 @@
 
 --------------------
 
-## If you lose one of them your account may be lost.
+## Info:
   - if u lose your revocation code:
     - **Scenario 1:** if u have the `maFiles` Folder, you can try and decript the `.maFile` (if u added an encription) using this app, after that open the file with Notepad and search `revocation_code`
     - **Scenario 2:** if u have Backup Steam Guard Codes, you can remove your Authenticator using one of those codes
   - if u lose Backup Steam Guard Codes but u have the rest, get them again from steam
   - other situations, your account is gone. **Don't lose your data!!!**
+
 --------------------
 
 **All data is stored in the `maFiles` folder where you extracted the program to.**
