@@ -1,17 +1,49 @@
-- **Method A:** (works on version v0.3.1.2 and newer versions)
+- **Method A:** 
   - Create a `New Folder`
   - Extract the new version inside it
-  - Open `Steam Desktop Authenticator.exe` > File > Import .maFile
-  - if the imported file is encripted it will be added as decrypted
-  - after u add all your accounts u can ecrypt the data if u want. 
+  - Open the program > Go to > File > Import maFile
+  - If your file is encrypted enter encryption passkey
+    - If the imported file is encrypted it will be added as decrypted
+
+  - click the button "Select .maFile to Import" and find your old program folder > maFiles (folder) > there you will find your steam data
+
+----
+- Test:
+  - Run the new version of the app and test if you see your accounts
+  - If it works ok create a full backup of the new app including your steam data
+  - Keep the old program as a backup
+
+----
+- Finish:
+  - Now you can encrypt the steam data if you want.
+  - Move the new app version where you want
   
-- **Method B:** (manual update - works on any version)
+----
+----
+
+- **Method B:** (manual update)
   - Create a `New Folder`
   - Extract the new version inside it
-  - copy `maFiles` from your old program to this new one
-  - Run the new version of `Steam Desktop Authenticator.exe` and test if u see your accounts
-  - Arhive the old program and keep it as a backup
-  - Move the new version where u want
+  - Copy `maFiles` from your old program to this new one
+
+  - If it works ok create a full backup of the new app including your steam data
+  - Keep the old program as a backup
+
+  - Move the new app version where you want
+
+----
+- Test:
+  - Run the new version of the app and test if you see your accounts
+  - If it works ok create a full backup of the new app including your steam data
+  - Keep the old program as a backup
+
+----
+- Finish:
+  - Now you can encrypt the steam data if you want.
+  - Move the new app version where you want
+  
+----
+----
 
 **★ WARNING:**
   - **Do not delete or lose the maFiles directory! This will remove all your Steam account info!**
