@@ -47,5 +47,5 @@
 
 **★ WARNING:**
 - **Do not delete or lose the maFiles directory! 
--This will remove all your Steam account info!**
+- This will remove all your Steam account info!**
 - **Doing this will completely lock you out of your Steam account!**
