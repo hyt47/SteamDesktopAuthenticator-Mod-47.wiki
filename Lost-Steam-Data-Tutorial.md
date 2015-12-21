@@ -1,3 +1,5 @@
+--------------------
+
 ##Lost revocation code:
  - Scenario 1: if u have the maFiles Folder, you can try and decrypt the .maFile (if u added an encryption) using this app, 
     after that open the file with Notepad and search revocation_code
