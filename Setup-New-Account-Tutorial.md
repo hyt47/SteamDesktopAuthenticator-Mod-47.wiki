@@ -37,8 +37,8 @@
  
   - **Done**
  
-  - Now if u want you can encript your steam data `.maFile`
-    - click the button `Manage Encription`
+  - Now if u want you can encrypt your steam data `.maFile`
+    - click the button `Manage Encryption`
     - add a password **easy to Remember**
     - **write it down on paper & place it somewhere safe**
 
@@ -46,7 +46,7 @@
 
 ##★ Backup:
 - **Arhive the folder** `maFiles` to have it as a backup and place it somewhere safe
-- **Create a backup for revocation code & encription key (if u choose to add one to the app)**
+- **Create a backup for revocation code & encryption key (if u choose to add one to the app)**
 - **Arhive the program including your Steam data maFiles to have it as a Backup**
 - **Get Backup Steam Guard Codes**
   (Steam > Settings > Manage Steam Guard Account Security > Get Backup Steam Guard Codes)
@@ -69,7 +69,7 @@
 
 ## Info:
   - if u lose your revocation code:
-    - **Scenario 1:** if u have the `maFiles` Folder, you can try and decript the `.maFile` (if u added an encription) using this app, after that open the file with Notepad and search `revocation_code`
+    - **Scenario 1:** if u have the `maFiles` Folder, you can try and decript the `.maFile` (if u added an encryption) using this app, after that open the file with Notepad and search `revocation_code`
     - **Scenario 2:** if u have Backup Steam Guard Codes, you can remove your Authenticator using one of those codes
   - if u lose Backup Steam Guard Codes but u have the rest, get them again from steam
   - other situations, your account is gone. **Don't lose your data!!!**
