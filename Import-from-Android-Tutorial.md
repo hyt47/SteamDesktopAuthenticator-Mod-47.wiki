@@ -23,7 +23,7 @@
 
 ##★ Backup:
 - **Arhive the folder** `maFiles` to have it as a backup and place it somewhere safe
-- **Create a backup for revocation code & encription key (if u choose to add one to the app)**
+- **Create a backup for revocation code & encryption key (if u choose to add one to the app)**
 - **Arhive the program including your Steam data maFiles to have it as a Backup**
 - **Get Backup Steam Guard Codes**
   (Steam > Settings > Manage Steam Guard Account Security > Get Backup Steam Guard Codes)
