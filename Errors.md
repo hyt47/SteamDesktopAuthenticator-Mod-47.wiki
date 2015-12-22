@@ -1,7 +1,14 @@
+- **Startup error: Microsoft .NET Framework**
+
+  ![Startup error: Microsoft .NET Framework](https://cloud.githubusercontent.com/assets/10192561/11959200/bf630294-a8d4-11e5-89ca-5a6dea5f2bca.jpg)
+
+  **Fix:** Install [Microsoft .NET Framework 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42643) 
+
+-----
+
 - **CefSharp error.** You are missing depencies requires for CefSharp to run.
 
-  **Fix:**
-    - Install [Visual C++ Redistributable 2013 - vcredist_x86.exe](https://www.microsoft.com/en-us/download/details.aspx?id=40784) 
+  **Fix:** Install [Visual C++ Redistributable 2013 - vcredist_x86.exe](https://www.microsoft.com/en-us/download/details.aspx?id=40784) 
 
       (if your windows is running on 64 bits also install - vcredist_x86.exe)
 
