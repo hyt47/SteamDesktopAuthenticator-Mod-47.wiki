@@ -12,3 +12,11 @@
   **Fix:**
     - If u used Family view on Steam make sure it's off
     - Try again, Steam servers might be busy
+
+-----
+
+- **Error adding phone number. Steam returned "GeneralFailure"**
+
+  **Fix:** none
+    - Steam blocks too frequent use of same phone number
+    - Just wait a bit and try again or use a different number
