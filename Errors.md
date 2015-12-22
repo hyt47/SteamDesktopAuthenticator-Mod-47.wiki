@@ -2,7 +2,9 @@
 
   ![Startup error: Microsoft .NET Framework](https://cloud.githubusercontent.com/assets/10192561/11959200/bf630294-a8d4-11e5-89ca-5a6dea5f2bca.jpg)
 
-  **Fix:** Install [Microsoft .NET Framework 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42643) 
+  **Fix:** 
+  - Install [Microsoft .NET Framework 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42643) 
+  - for XP Install [Microsoft .NET Framework 4](https://www.microsoft.com/en-us/download/details.aspx?id=17851) 
 
 -----
 
