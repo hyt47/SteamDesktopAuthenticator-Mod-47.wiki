@@ -1,4 +1,4 @@
-- **Accounts Encrypted with this app are not backward compatible with older versions than v1.0.4.0 Steam Desktop Authenticator 47**
+- **Accounts Encrypted with this app are not backward compatible with older versions than v1.0.4.0 of Steam Desktop Authenticator 47**
 
 - **Accounts Encrypted are not compatible with the original "Steam Desktop Authenticator**
 
