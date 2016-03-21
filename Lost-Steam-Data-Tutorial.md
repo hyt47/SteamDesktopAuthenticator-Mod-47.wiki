@@ -13,23 +13,13 @@
 ##Lost Steam Desktop Authenticator encryption passkey:
 - Your Authenticator is gone, remove it from Steam
 
-##I Lost my "maFiles: folder or ".maFile" or "manifest.json"
-"manifest.json" is not needed if your data is decrypted or encrypted with app version 1.0.4.0 or later
-- If you have a backup of the "maFiles" folder, restore your account from there
-- or 
-- If you extracted your account from your Android Device, you can do it again
-- or 
-- Remove your Authenticator from Steam
+##I Lost my "manifest.json"
+- "manifest.json" is not needed if your data is decrypted or encrypted with app version 1.0.4.0 or later
 
-##I Lost "manifest.json" and my account was not encrypted
-"manifest.json" is not needed if your data was not encrypted
-- copy "maFiles" folder, to desktop, Open the app and Import your account from desktop/maFiles select the ".maFile" > Done
-- or 
-- If you have a backup of the "maFiles" folder, restore your account from there
-- or 
-- If you extracted your account from your Android Device, you can do it again
-- or 
-- Remove your Authenticator from Steam
+##I Lost ".maFile"
+- your Authenticator is gone if u don't have a backup.
+- If u imported your account from an Android Device u can import it again.
+- If u cant re-add your .maFile, Remove your Authenticator from Steam
 
 --------
 --------
