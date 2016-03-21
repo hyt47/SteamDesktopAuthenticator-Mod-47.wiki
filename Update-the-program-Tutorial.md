@@ -22,6 +22,8 @@
 ----
 
 - **Method B:** (manual update)
+  - Decrypt your files
+
   - Create a `New Folder`
   - Extract the new version inside it
   - Copy `maFiles` from your old program to this new one
