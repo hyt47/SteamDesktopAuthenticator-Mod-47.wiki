@@ -14,7 +14,7 @@
 - Your Authenticator is gone, remove it from Steam
 
 ##I Lost my "manifest.json"
-- "manifest.json" is not needed if your data is decrypted or encrypted with app version 1.0.4.0 or later
+- "manifest.json" is not needed if your data is decrypted or encrypted with app version 1.0.4.0 or higher
 
 ##I Lost ".maFile"
 - your Authenticator is gone if u don't have a backup.
