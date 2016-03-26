@@ -1,3 +1,6 @@
+NOT TESTED
+-------------
+
 **Import account from [SteamBot](https://github.com/Jessecar96/SteamBot)**
 
 1. Go to `SteamBot-master\Bin\Debug\authfiles\`
