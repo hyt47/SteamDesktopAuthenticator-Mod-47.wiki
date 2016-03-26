@@ -8,3 +8,5 @@ NOT TESTED
 3. Rename `YourSteamUsername - Copy.auth` to `SteamID64Code.maFile`
 4. Open the SDA app and import the file
 5. Done!
+
+## If someone tests this pls leave a message! To confirm that it works!
