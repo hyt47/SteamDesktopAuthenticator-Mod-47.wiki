@@ -78,7 +78,7 @@ Add to SDA 47
 -----------------------------------------
 - Use a new SDA 47 app that doesn't have any account added
 - Open the folder:  `SDA 47/maFiles`
-- Delete `manifest.json`
+- Delete `manifest.json` (if it exists)
 
 - Start the app, go to `Account > Login Again`
  - if it gives an error `general faliture` just repeat this step: `Account > Login Again`
