@@ -72,8 +72,9 @@ Create `SteamID64Code.maFile`
 
 Add to SDA 47
 -----------------------------------------
-- open the folder:  `SDA 47/maFiles`
-- delete `manifest.json`
+- Use a new SDA 47 app that doesn't have any account added
+- Open the folder:  `SDA 47/maFiles`
+- Delete `manifest.json`
 
 - Start the app, go to `Account > Login Again`
  - if it gives an error `general faliture` just repeat this step: `Account > Login Again`
