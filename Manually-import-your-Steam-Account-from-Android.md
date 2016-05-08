@@ -1,3 +1,6 @@
+Works only for rooted devices!!!
+--------------------------
+
 Do this at your own risk !!!
 --------------------------
 --------------------------
