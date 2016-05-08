@@ -21,7 +21,7 @@ Variables needed:
 - secret_1=
 - status=
 - device_id=
-- SteamID= (Your Steam ID 64 code)
+- SteamID= (Your Steam ID 64 code, you can find it here https://steamrep.com/) 
 
 
 variables to set:
