@@ -30,7 +30,7 @@ variables to set:
 
 other info - variables:
 -----------------------------------------
-- status= null, set it to 1
+- if > status = null, inside the Android data set it to 1 inside .maFile
 
 variables to leave empty:
 -----------------------------------------
