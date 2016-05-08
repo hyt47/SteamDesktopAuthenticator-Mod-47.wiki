@@ -28,6 +28,9 @@ variables to set:
 -----------------------------------------
 - fully_enrolled = true
 
+other info - variables:
+-----------------------------------------
+- status= null, set it to 1
 
 variables to leave empty:
 -----------------------------------------
