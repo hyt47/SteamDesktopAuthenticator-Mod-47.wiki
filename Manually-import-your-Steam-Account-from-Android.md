@@ -75,7 +75,7 @@ Create `SteamID64Code.maFile`
 `{"shared_secret":"11111111","serial_number":"11111111","revocation_code":"11111111","uri":"otpauth://totp/Steam:11111111?secret=11111111&issuer=Steam","server_time":11111111,"account_name":"11111111","token_gid":"11111111","identity_secret":"11111111","secret_1":"11111111","status":11111111,"device_id":"android:11111111","fully_enrolled":true,"Session":{"SessionID":"","SteamLogin":"","SteamLoginSecure":"","WebCookie":"","OAuthToken":"","SteamID":11111111}}`
 
 - replace the data that has "11111111" with your data
-- double check if your data is corect
+- double check if your data is correct
 - save
 - rename the file to "SteamID64Code.maFile"
 
