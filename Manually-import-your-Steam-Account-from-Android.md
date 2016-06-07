@@ -91,8 +91,10 @@ Add to SDA 47
 - **Done!**
 
 
+Final File Example:
+-----------------------------------------
+- This is an example of the final code, I replaced my data with random data:
 
-this is an example of the code, i replaced my data with random data
 {
 "shared_secret":"Adra+1Asfd/aadd/AADadA=",
 "serial_number":"345346346353534535",
