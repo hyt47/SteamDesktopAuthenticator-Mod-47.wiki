@@ -65,7 +65,7 @@ variables to leave empty:
 
 **Read data 2**
 - Open: /data/data/com.valvesoftware.android.steam.community/shared_prefs/steam.uuid.xml
-- Inside you will find a code "android:113432a-11112313m-1223123111a-234234-1111"
+- Inside you will find a code similar to this example: "android:113432a-11112313m-1223123111a-234234-1111"
 - your "device_id" is = "android:113432a-11112313m-1223123111a-234234-1111"
 
 Create `SteamID64Code.maFile`
