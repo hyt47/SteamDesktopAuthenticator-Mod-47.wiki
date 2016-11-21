@@ -17,7 +17,7 @@ Replace `user1` with your user in the command
 
 Terminal: `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authenticator 47.exe"`
 - :x: And to Quit I tested: 
-    - Terminal `Ctrl+C`  - **works fine** :star:
+    - In Terminal use `Ctrl+C`  - **works fine** :star:
     - `X` button  - Exits the app and gives an error log in the Terminal :warning:
     - `Task bar` > `Right Click` > `Close` Exits and generates an error log in the Terminal :warning:
     - `File` > `Quit` - generate an error log in the Terminal in ~ 20 sec and after that Exits the app :warning::warning:
