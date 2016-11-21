@@ -12,10 +12,10 @@ Start the App:
         - if :blue_book: **Settings for Linux** are set  - **works fine** :star:
         - if :blue_book: **Settings for Linux** are not set  - it fails to close the app :no_entry:
 
-### 2. Start from Terminal
+### 2. Start from Terminal - **works fine** :star:
 Replace `user1` with your user in the command
 
-Terminal: `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authenticator 47.exe"` - **works fine** :star:
+Terminal: `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authenticator 47.exe"`
 - :x: And to Quit I tested: 
     - Terminal `Ctrl+C`  - **works fine** :star:
     - `X` button  - Exits the app and gives an error log in the Terminal :warning:
