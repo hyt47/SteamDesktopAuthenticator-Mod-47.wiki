@@ -13,6 +13,7 @@ Start the App:
         - if :blue_book: **Settings for Linux** are not set  - it fails to close the app :no_entry:
 
 ### 2. Start from Terminal
+Replace `user1` with your user
 Terminal: `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authenticator 47.exe"` - **works fine** :star:
 - :x: And to Quit I tested: 
     - Terminal `Ctrl+C`  - **works fine** :star:
@@ -49,7 +50,7 @@ Use :blue_book: Settings for Linux:
     - And to Quit use `X` button or task bar (`Right Click` > `Close`) or in Terminal `Ctrl+C`
 
 - Or Start from Terminal: 
-
+    - Replace `user1` with your user
     - `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authenticator 47.exe"`
 
     - `$ eclipse >/dev/null`
