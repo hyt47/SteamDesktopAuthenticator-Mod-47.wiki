@@ -19,10 +19,7 @@ Terminal: `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authent
 - :x: And to Quit I tested: 
     - Terminal `Ctrl+C`  - **works fine** :star:
     - `X` button  - Exits the app and gives an error log in the Terminal :warning:
-        - **Can be fixed**: enter command `$ eclipse >/dev/null`  **works fine** :star:
-    - `Task bar` > `Right Click` > `Close` (
-        - if `$ eclipse >/dev/null` was not used  - **works fine** :star:
-        - if `$ eclipse >/dev/null` was used  - Exits and generates an error log in the Terminal :warning:
+    - `Task bar` > `Right Click` > `Close` Exits and generates an error log in the Terminal :warning:
     - `File` > `Quit` - generate an error log in the Terminal in ~ 20 sec and after that Exits the app :warning::warning:
 
 
@@ -54,10 +51,7 @@ Use :blue_book: Settings for Linux:
 - Or Start from Terminal: 
     - Replace `user1` with your user in the command
     - `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authenticator 47.exe"`
-
-    - `$ eclipse >/dev/null`
-
-        - And to Quit use `File`>`Quit` or `X` button or in Terminal `Ctrl+C`
+    - And to Quit use in Terminal `Ctrl+C`
 
 
 
