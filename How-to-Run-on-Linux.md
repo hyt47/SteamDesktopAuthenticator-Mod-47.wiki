@@ -14,6 +14,7 @@ Start the App:
 
 ### 2. Start from Terminal
 Replace `user1` with your user in the command
+
 Terminal: `mono "/home/user1/Downloads/SDA 47 Mini Release/Steam Desktop Authenticator 47.exe"` - **works fine** :star:
 - :x: And to Quit I tested: 
     - Terminal `Ctrl+C`  - **works fine** :star:
