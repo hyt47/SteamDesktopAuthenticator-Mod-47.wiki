@@ -41,6 +41,7 @@ System Tray: `Uncheck` > `Hide Taskbar Icon, Show the icon only on System Tray`
 
 System Tray: `Uncheck` > `Start minimized to System Tray`
 
+-------------------
 
 Conclusion
 -------------------
