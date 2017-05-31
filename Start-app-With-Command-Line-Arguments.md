@@ -16,8 +16,12 @@
 
 -ServerAddresshttp://localhost:4141/
 
+
+
 -HideTaskbarIcon1 (0 to disable)
 
 -StartMinimizedToSystemTray1 (0 to disable)
 
 -AppCanBeStartedMultipleTimes1 (0 to disable)
+
+-EncryptionKey0101010101...
